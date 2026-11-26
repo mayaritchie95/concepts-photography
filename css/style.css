@@ -292,6 +292,10 @@ form .btn-solid { margin-top: 32px; }
 .footer-bottom { margin-top: clamp(40px,5vw,64px); padding-top: 24px; border-top: 1px solid var(--hairline); display:flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; color: var(--grey); font-size: 0.78rem; letter-spacing: 0.04em; }
 .footer-bottom a { color: var(--grey); }
 .footer-bottom a:hover { color: var(--ink); }
+.footer-credit { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hairline); display:flex; justify-content:center; }
+.footer-credit a { display:inline-flex; align-items:center; gap:7px; color: var(--grey); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; transition: opacity 0.2s; }
+.footer-credit a:hover { opacity: 1; }
+.pagepros-logo { height: 13px; width:auto; display:inline-block; position: relative; top: 1px; }
 @media (max-width: 860px) { .footer-top { grid-template-columns: 1fr; gap: 34px; } }
 
 @media (prefers-reduced-motion: reduce) {
